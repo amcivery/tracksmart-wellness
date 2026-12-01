@@ -150,6 +150,7 @@ export default function GuideLayout({ guide }: GuideLayoutProps) {
                     {guide.faq.map((item, i) => (
                       <details
                         key={i}
+                        id={item.id}
                         className="group rounded-2xl border border-slate-800 bg-slate-900/60 p-5"
                       >
                         <summary className="flex cursor-pointer list-none items-start justify-between gap-4 text-left text-base font-semibold text-white marker:content-none">
