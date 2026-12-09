@@ -47,7 +47,7 @@ export default async function GuidePage({
     headline: guide.metaTitle,
     description: guide.metaDescription,
     datePublished: guide.publishedAt,
-    dateModified: guide.publishedAt,
+    dateModified: guide.updatedAt || guide.publishedAt,
     author: {
       "@type": "Organization",
       name: "TrackSmart Wellness",

@@ -5,7 +5,7 @@ import { guides } from "@/lib/guides/index";
 export default function sitemap(): MetadataRoute.Sitemap {
   const guideEntries: MetadataRoute.Sitemap = guides.map((g) => ({
     url: absoluteUrl(`/guides/${g.slug}`),
-    lastModified: new Date(g.publishedAt),
+    lastModified: new Date(g.updatedAt || g.publishedAt),
     changeFrequency: "monthly",
     priority: g.priority === "high" ? 0.8 : 0.7,
   }));

@@ -57,7 +57,7 @@ const benefits = [
   {
     title: "What Does a Low Oura Readiness Score Actually Mean?",
     body:
-      "We translate sleep balance, HRV, resting heart rate, body temperature, and timing signals into plain-English explanations so you know whether today calls for recovery, focus work, or a lighter training session.",
+      "We translate your Oura readiness signals, such as HRV, resting heart rate, sleep, body temperature, and breathing, into plain-English explanations so you know whether today calls for recovery, focus work, or a lighter training session.",
     icon: Brain,
   },
   {
@@ -84,17 +84,17 @@ const faqs = [
   {
     question: "Why is my Oura readiness score so low even when I think I slept enough?",
     answer:
-      "A low readiness score can come from more than total sleep time. Oura also weighs HRV trends, resting heart rate, body temperature shifts, sleep timing, recent strain, and how well your body recovered from prior days. If one or two of those signals are off, your score can drop even after a long night.",
+      "A low readiness score can come from more than total sleep time. On Gen3 and newer rings, Oura groups its Readiness contributors into Recovery (HRV balance, resting heart rate, and time in recovery state), Sleep (total sleep, restorative sleep, time awake, and sleep fragmentation), and Body Balance (body temperature, respiratory rate, and nighttime breathing). If one or two of those signals are off, your score can drop even after a long night. Older rings show a different, older contributor list.",
   },
   {
     question: "What are Oura readiness score ranges in 2026, and what should I do at each level?",
     answer:
-      "In practical terms, most people treat the lower range as a recovery-first day, the middle range as a moderate output day, and the higher range as a green light for heavier training or cognitively demanding work. The best interpretation depends on your baseline, recent stress load, and whether the trend is improving or slipping over several days.",
+      "Oura labels Readiness Scores 85-100 Optimal, 70-84 Good, 60-69 Fair, and 0-59 Pay Attention. In practical terms, most people treat the lower range as a recovery-first day, the middle range as a moderate output day, and the higher range as a green light for heavier training or cognitively demanding work. The best interpretation depends on your baseline, recent stress load, and whether the trend is improving or slipping over several days.",
   },
   {
     question: "How is a Whoop recovery score explained differently from an Oura readiness score?",
     answer:
-      "Both scores estimate recovery, but the weighting and framing are different. Whoop centers recovery around HRV, resting heart rate, sleep, and recent strain, while Oura adds its own readiness model and sleep timing emphasis. TrackSmart Wellness helps you compare the same underlying physiology without getting lost in brand-specific labels.",
+      "Both scores estimate recovery, but the weighting and framing are different. Whoop centers recovery around HRV, resting heart rate, sleep, and recent strain, while Oura uses its own readiness model, with contributors grouped as Recovery, Sleep, and Body Balance on Gen3 and newer rings. TrackSmart Wellness helps you compare the same underlying physiology without getting lost in brand-specific labels.",
   },
   {
     question: "If my readiness score is low, what should I do today for exercise, caffeine, and sleep?",

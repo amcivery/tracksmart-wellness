@@ -1585,7 +1585,7 @@ export default function ReadinessInterpreter() {
               Understand your score before interpreting it
             </h2>
             <p className="mt-4 text-base leading-7 text-slate-300">
-              This tool explains the score you enter; it does not reproduce the wearable maker's scoring model or assess whether exercise is safe for you.
+              This tool explains the score you enter; it does not reproduce the wearable maker's scoring model or assess whether exercise is safe for you. Oura's Readiness Score now groups its contributors into Recovery, Sleep, and Body Balance for Gen3 or newer rings, and a hard workout no longer counts directly toward it, so the context toggles below are background for your own reading, not inputs to Oura's model. Gen2 and older rings show an older view with different contributors.
             </p>
             <div className="mt-6 space-y-3">
               <a

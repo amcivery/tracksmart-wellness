@@ -70,6 +70,14 @@ export default function GuideLayout({ guide }: GuideLayoutProps) {
     day: "numeric",
   });
 
+  const updatedDate = guide.updatedAt
+    ? new Date(guide.updatedAt).toLocaleDateString("en-US", {
+        year: "numeric",
+        month: "long",
+        day: "numeric",
+      })
+    : null;
+
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100">
       <SiteHeader activePath={`/guides/${guide.slug}`} />
@@ -106,6 +114,12 @@ export default function GuideLayout({ guide }: GuideLayoutProps) {
                 <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
                   <BookOpen className="h-4 w-4" />
                   <span>Published {pubDate}</span>
+                  {updatedDate && (
+                    <>
+                      <span className="text-slate-700">·</span>
+                      <span>Updated {updatedDate}</span>
+                    </>
+                  )}
                   <span className="text-slate-700">·</span>
                   <span>Educational guide</span>
                 </div>
