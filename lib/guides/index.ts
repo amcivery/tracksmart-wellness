@@ -18,6 +18,7 @@ export interface GuideSection {
 export interface GuideFaq {
   question: string;
   answer: string;
+  id?: string;
 }
 
 export interface RelatedTool {
@@ -220,6 +221,12 @@ export const guides: Guide[] = [
         question: "What is the difference between a readiness score of 60 and 65?",
         answer:
           "Both fall in Oura's Fair range (60-69). Oura's support pages do not say what separates a 60 from a 65, so the most useful comparison is your own breakdown. Open Recovery, Sleep, and Body Balance in the Oura app and see which contributors differ between the two days. One score is one data point, so look for the pattern across several days.",
+      },
+      {
+        question: "New ring? Your first scores are still calibrating",
+        answer:
+          "Sleep and Readiness Scores can appear after one night of wear, but Oura is still learning your personal averages. Oura says the app starts from population averages to generate insights and can take up to two weeks to learn average values for each Readiness contributor. After that, daily readings are evaluated against those averages. Oura says long-term Health baselines usually take 2–4 weeks of consistent wear, especially during sleep, and the app may show a message that those metrics are still calibrating. Keep wearing the ring, especially overnight, and read trends rather than single days. Don't treat an early 60 as your new baseline. A new or replacement ring may also need time: Oura says slight hardware differences can affect temperature readings at first, and the temperature baseline may take some time to re-establish.",
+        id: "new-ring-your-first-scores-are-still-calibrating",
       },
     ],
     relatedTool: {
