@@ -1587,6 +1587,9 @@ export default function ReadinessInterpreter() {
             <p className="mt-4 text-base leading-7 text-slate-300">
               This tool explains the score you enter; it does not reproduce the wearable maker's scoring model or assess whether exercise is safe for you. Oura's Readiness Score now groups its contributors into Recovery, Sleep, and Body Balance for Gen3 or newer rings, and a hard workout no longer counts directly toward it, so the context toggles below are background for your own reading, not inputs to Oura's model. Gen2 and older rings show an older view with different contributors.
             </p>
+            <p className="mt-4 text-base leading-7 text-slate-300">
+              If you&apos;re wearing a new or replacement ring, early scores may still be calibrating — see <a href="/guides/oura-readiness-score-60-meaning#new-ring-your-first-scores-are-still-calibrating" className="font-semibold text-cyan-300 hover:text-cyan-200 underline">New ring? Your first scores are still calibrating</a> in What an Oura readiness score of 60 means.
+            </p>
             <div className="mt-6 space-y-3">
               <a
                 href="/guides/why-is-my-oura-readiness-score-low"
