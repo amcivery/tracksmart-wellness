@@ -154,6 +154,11 @@ export const guides: Guide[] = [
         answer:
           "Sleep Debt is an Oura app feature that, in Oura's words, \"shows how much sleep you've missed over the past two weeks, based on your personal sleep need estimation.\" It counts all your sleep, including naps, and gives more weight to recent days. Oura shows it in hours and minutes as None (0 hours), Low (under 2 hours), Moderate (2–5 hours), or High (over 5 hours). It is for Gen3 or later rings with an active membership.\n\nDoes it affect Readiness? Oura’s pages don’t say clearly. Sleep Debt isn’t named among the ten contributors in the Recovery, Sleep, and Body Balance groups. So treat Sleep Debt as a separate sleep measure, not as a Readiness contributor.\n\nTwo practical takeaways. First, look at Sleep Debt over several days and compare it with the Sleep group in your Readiness breakdown. Second, if it builds up, Oura suggests going to bed a little earlier and keeping a steady wake-up time, or fitting in short naps when that isn’t realistic: \"You don’t need to make up for everything at once.\"",
       },
+      {
+        question: "Do naps count toward my Oura scores?",
+        answer:
+          "Yes. Oura says naps are accounted for \"in Sleep and Readiness Scores,\" but that doesn't mean a nap will raise either one. Oura says your Sleep Score \"may be impacted (positively or negatively) depending on the quality of rest and timing of your nap.\" For Gen3 and later rings, Oura says the only Sleep and Readiness contributors that naps don't affect are Latency (part of the Sleep Score) and Time in Recovery State (part of the Readiness Score).\n\nOura counts sleep as a nap when it lasts between 15 minutes and three hours and includes at least one sleep stage. Longer sleep is treated as your longest sleep period. A nap recorded after 6 PM won't update your scores until the next morning. Naps can't be adjusted by hand, but you can delete one recorded inaccurately. Oura also often won't detect a nap within four hours of the end of your main sleep.\n\nOura says the best time to nap is usually in the early afternoon, and its deep sleep guidance notes that long naps can reduce deep sleep. Treat that as a tip, not a rule. One nap is one day of data. If short nights keep adding up, look at the Sleep and Recovery groups over several days instead of expecting a nap to fix your score.",
+      },
     ],
     relatedTool: {
       href: "/tools/readiness-interpreter",
@@ -164,6 +169,7 @@ export const guides: Guide[] = [
     relatedGuides: [
       "oura-readiness-score-60-meaning",
       "should-i-workout-with-low-oura-readiness",
+      "oura-body-temperature-explained",
     ],
   },
 
@@ -236,6 +242,7 @@ export const guides: Guide[] = [
     relatedGuides: [
       "why-is-my-oura-readiness-score-low",
       "should-i-workout-with-low-oura-readiness",
+      "oura-body-temperature-explained",
     ],
   },
 
@@ -314,6 +321,7 @@ export const guides: Guide[] = [
     relatedGuides: [
       "why-is-my-oura-readiness-score-low",
       "oura-readiness-score-60-meaning",
+      "oura-body-temperature-explained",
     ],
   },
 
@@ -459,6 +467,109 @@ export const guides: Guide[] = [
     relatedGuides: [
       "whoop-recovery-red-should-i-train",
       "why-is-my-oura-readiness-score-low",
+    ],
+  },
+
+  // ── GUIDE 6 ──────────────────────────────────────────────────────────────
+  {
+    slug: "oura-body-temperature-explained",
+    device: "oura",
+    intent: "informational",
+    priority: "medium",
+    title: "What Does Oura's Body Temperature Reading Mean?",
+    metaTitle:
+      "What Does Oura's Body Temperature Reading Mean? (+/- Explained)",
+    metaDescription:
+      "Oura shows body temperature as a +/- change from your own baseline, not a thermometer reading. Here's what the number means, why it shifts, and what to check.",
+    keywords: [
+      "oura body temperature",
+      "oura temperature deviation",
+      "what does oura body temperature mean",
+      "oura temperature baseline",
+      "oura skin temperature",
+      "body temperature readiness contributor",
+    ],
+    publishedAt: "2026-12-24",
+    intro:
+      "If you open Oura's Readiness screen and see Body Temperature showing something like +0.4 or -0.3, it is easy to read that as a thermometer result. It isn't one. Oura shows body temperature as a change from your own usual nighttime temperature, written as a plus or minus value around 0.0.\n\nThat makes it useful context, but easy to overread after one unusual night. This guide explains what the +/- reading measures, why it shifts, and what to check.",
+    sections: [
+      {
+        heading: "What the +/- number actually measures",
+        body: "In the Oura app, body temperature is \"the measure of changes in your average nighttime temperature, as compared to your normal baseline temperature.\" Oura works out that baseline during your first couple of weeks of wear and adjusts it as needed.\n\nIn Oura's words, \"The closer the reading is to 0.0, the closer your current skin temperature is to your long-term average.\" A plus or minus value means last night was above or below your usual.\n\nOura measures during sleep because daytime temperature is affected by eating, drinking, exercising, and other external factors. The Daily view shows the average of the previous night's readings, so the number is about last night, not how you feel right now.",
+      },
+      {
+        heading: "Skin temperature is not the same as a thermometer reading",
+        body: "Oura says it measures average body temperature from the skin, \"which is not the same as basal, or core body temperature.\" So a +/- value is not a body temperature in degrees. It should not be compared with a thermometer reading or with anyone else's number. It only tells you how last night compared with your own usual nights.",
+      },
+      {
+        heading: "Where Body Temperature fits in Readiness",
+        body: "On Gen3 or newer rings with an active Oura membership, Oura's updated Readiness view groups ten contributors into three areas: Recovery, Sleep, and Body Balance. Body Balance covers overnight readings of body temperature, respiratory rate, and nighttime breathing. Oura describes this group as looking for signs of extra strain on your body.\n\nThe Body Temperature contributor \"compares the change in your previous night's body temperature to your average, long-term nighttime body temperature.\" Oura says daily fluctuations are typical, \"but when they extend beyond your personal average, you'll see a decrease in your Readiness Score.\"\n\nOura says body temperature \"can only lower your Readiness Score, not boost it.\" A night outside your normal range, above or below 0.0, makes the Body temperature contributor show \"Pay attention.\"",
+      },
+      {
+        heading: "Why the reading can shift",
+        body: "A reading away from 0.0 does not point to one cause. Oura names several contexts, without saying which applies to you:\n\n1. Cool surroundings. For readings lower than your average, Oura points to changes in your internal regulatory system, which can come from low peripheral blood flow, cool environmental temperatures, or the follicular phase of the menstrual cycle.\n2. Menstrual cycle phase. Oura mentions the follicular phase for lower readings and the luteal phase for significant changes.\n3. Physical activity. Oura says temperature can be used to look at strain and recovery during physical activity.\n4. Pregnancy. Oura's contributors page lists a change in pregnancy status among the things that can go with significant changes in average body temperature.\n5. Illness or other physiological strain. Oura includes these in its list too. The reading does not tell you which item on the list applies, so it is context to look at alongside how you feel, not a conclusion.\n6. A new or replacement ring. Oura says the temperature baseline may take some time to be re-established after switching rings, because of slight hardware differences.\n\nContext matters. A cold bedroom or a new ring can explain an otherwise puzzling reading.",
+      },
+      {
+        heading: "One unusual night vs. a pattern",
+        body: "Oura's advice is to look for patterns over time instead of focusing on a single reading.\n\nThe Daily view shows last night's average. The Trend view shows a weighted average over a three-day window, with more recent days counting more. If the trend stays near 0.0, one off night usually matters less. If it sits away from 0.0 for several days, that is worth a closer look, with context.\n\nIllustrative example, not a typical value: one +0.5, then readings back near 0.0, differs from a trend above baseline for most of a week.",
+      },
+      {
+        heading: "A modest plan for what to check",
+        body: "You do not need to react to one reading:\n\n1. Look at the trend. In the app, go to the menu, then Trends, then Readiness, then Body temperature, and see whether recent nights sit near 0.0.\n2. Check the rest of Body Balance. See whether respiratory rate or nighttime breathing also look different, or whether temperature is the only one.\n3. Note the context, such as room temperature, cycle timing, a hard workout, or a new ring.\n4. Adjust modestly if you want to, for example with a more comfortable bedroom temperature or an easier day after a hard session.\n5. If a pattern worries you or you feel unwell, talk to a qualified clinician. Oura says the ring \"is not a medical device and is not intended to diagnose, treat, cure, monitor, or prevent medical conditions or illnesses.\"",
+      },
+      {
+        heading: "Put your Readiness Score in context",
+        body: "If a temperature shift came with a lower Readiness Score, the free Readiness Score Interpreter can help you read the score itself. Enter your Oura score and optional context such as high training load or poor sleep to get a plain-English explanation and an action plan for today. It does not read your temperature data, so use the steps above for the temperature trend.\n\nEducational note: This guide is for educational purposes only and is not medical advice, diagnosis, or treatment. Use your own judgment, and consult a qualified clinician with any health concerns.",
+      },
+    ],
+    faq: [
+      {
+        question:
+          "Why does Oura show my body temperature as +0.3 or -0.2 instead of degrees?",
+        answer:
+          "Oura shows changes in your skin temperature as fluctuations above or below your personal baseline, not as a thermometer reading. The closer the reading is to 0.0, the closer last night's skin temperature is to your long-term average.",
+      },
+      {
+        question:
+          "Is Oura's body temperature the same as my core body temperature?",
+        answer:
+          "No. Oura says it measures average body temperature from the skin, which is not the same as basal, or core body temperature. Treat the +/- value as a comparison with your own usual nights.",
+      },
+      {
+        question:
+          "Can a good body temperature reading raise my Readiness Score?",
+        answer:
+          "No. Oura says body temperature can only lower your Readiness Score, not boost it. When it goes outside your normal range, above or below 0.0, the contributor shows \"Pay attention.\"",
+      },
+      {
+        question:
+          "What does a lower-than-usual body temperature reading mean?",
+        answer:
+          "Oura says readings lower than your average are likely due to changes in your internal regulatory system, which can come from low peripheral blood flow, cool environmental temperatures, or the follicular phase of the menstrual cycle. A below-baseline reading can also show \"Pay attention.\" Look at the trend over several nights and note the context.",
+      },
+      {
+        question:
+          "Why is my body temperature reading off after switching to a new ring?",
+        answer:
+          "Oura says that after you start using a new or replacement ring, it may take some time for your temperature baseline to be re-established, because of slight hardware differences between rings. Your data should gradually return to your typical baseline. Oura suggests contacting its support team if readings still seem off after a few weeks.",
+      },
+      {
+        question:
+          "Should I worry about one unusual body temperature reading?",
+        answer:
+          "Usually one night is not enough to judge. Oura says daily fluctuations are typical and suggests looking for patterns over time. Check the Trend view, look at the rest of Body Balance, and note any context. If a pattern worries you or you feel unwell, talk to a qualified clinician.",
+      },
+    ],
+    relatedTool: {
+      href: "/tools/readiness-interpreter",
+      label: "Readiness Score Interpreter",
+      description:
+        "Enter your Readiness Score and a little context to get a plain-English explanation and an action plan for today. No sign-up required.",
+    },
+    relatedGuides: [
+      "why-is-my-oura-readiness-score-low",
+      "oura-readiness-score-60-meaning",
+      "should-i-workout-with-low-oura-readiness",
     ],
   },
 ];
